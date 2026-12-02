@@ -4,7 +4,7 @@
   Passionate about building scalable web applications, creating user-friendly experiences, and solving real-world problems through technology.
 </p>
 <p align="center">
-<img src="https://media.licdn.com/dms/image/v2/D5616AQFQxgbZ0KOcyw/profile-displaybackgroundimage-shrink_350_1400/B56ZytpjLAIIAY-/0/1772439877159?e=1793232000&v=beta&t=CuhijEm-sugVCnULPSQTjCyOMfNeylizTx1Euk_xA_g"  alt="coding animation"/>
+<img src="[https://media.licdn.com/dms/image/v2/D5616AQFQxgbZ0KOcyw/profile-displaybackgroundimage-shrink_350_1400/B56ZytpjLAIIAY-/0/1772439877159?e=1793232000&v=beta&t=CuhijEm-sugVCnULPSQTjCyOMfNeylizTx1Euk_xA_g](https://media.licdn.com/dms/image/v2/D5616AQFQxgbZ0KOcyw/profile-displaybackgroundimage-shrink_350_1400/B56ZytpjLAIIAY-/0/1772439877159?e=1798070400&v=beta&t=iBBnDt-iEjycaHzEKhIMZWO6NcrerQBr14d5lixDCCU)"  alt="coding animation"/>
 
 </p>
 
