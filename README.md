@@ -13,7 +13,7 @@
 - [Shakti ERP](https://erp.shakti.org.bd/)
 - [Inventory Dashboard](https://github.com/Shajjad002/Inventory-Dashboard.git)
 - [E-Commerce](https://github.com/Shajjad002/E-Commerce.git)
-- [Food App](https://github.com/Shajjad002/Food.git)
+- [AI-MIS--ERP](https://github.com/Shajjad002/AI-MIS--ERP.git)
 - [Book Tickets](https://github.com/Shajjad002/book_tickets.git)
 
 ---
