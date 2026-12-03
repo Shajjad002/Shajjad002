@@ -9,12 +9,13 @@
 </p>
 
 ## 🚀 Projects
+- [AI-MIS--ERP](https://github.com/Shajjad002/AI-MIS--ERP.git)
+- [SmartExpenseTracker](https://github.com/Shajjad002/book_tickets.git)
 - [User Authentication](https://github.com/Shajjad002/UserAuthentication.git)
 - [Shakti ERP](https://erp.shakti.org.bd/)
 - [Inventory Dashboard](https://github.com/Shajjad002/Inventory-Dashboard.git)
 - [E-Commerce](https://github.com/Shajjad002/E-Commerce.git)
-- [AI-MIS--ERP](https://github.com/Shajjad002/AI-MIS--ERP.git)
-- [Book Tickets](https://github.com/Shajjad002/book_tickets.git)
+
 
 ---
 
